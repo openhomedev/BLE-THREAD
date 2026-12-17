@@ -50,3 +50,4 @@ NODE=5 bash host/pair-lock.sh             # run as the normal user, no sudo; use
 ## Security
 No passwords, Thread dataset or network keys are stored here. Use your own dataset and rotate it.
 # BLE-THREAD-working
+# BLE-THREAD-working
